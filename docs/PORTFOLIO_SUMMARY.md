@@ -25,10 +25,6 @@ not smoothed over into a clean narrative.
   configset registration gap, and a client-library auto-pagination bug
   that silently duplicated results.
 
-**Not used, and why**: "operated Solr/SolrCloud in production," "scaled
-search to production traffic" — no production Solr/SolrCloud deployment;
-this lab runs standalone Solr, not a production SolrCloud cluster.
-
 ## Design notes
 
 **"Walk me through your text analysis chain."**
@@ -77,10 +73,3 @@ beats OpenSearch here.
   degradation
 - Three real, diagnosed-and-fixed operational bugs, each with a
   regression test
-
-## Claims this project does NOT support
-
-- Prior professional Solr/SolrCloud production experience
-- Multi-node SolrCloud, ZooKeeper coordination, or replica failover
-  (standalone mode only — stated directly in `docs/ARCHITECTURE.md`)
-- Production-scale sizing or a managed-service cost comparison

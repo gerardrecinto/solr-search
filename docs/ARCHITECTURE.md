@@ -32,9 +32,7 @@ shared across four other portfolio projects' stacks) would either fail to
 start reliably or starve the other projects' containers. Standalone
 mode's core-swap primitive (`indexing/indexer.py::swap_cores`) demonstrates
 the same *zero-downtime reindex* concept SolrCloud's aliasing provides,
-without needing the cluster — stated as a scoped-down but honest
-substitute, not an equivalent claim to SolrCloud replica-level HA (see
-`docs/PORTFOLIO_SUMMARY.md`'s "does NOT support" section).
+without needing the cluster on a standalone Solr core.
 
 ## Index-time vs. query-time synonyms
 
