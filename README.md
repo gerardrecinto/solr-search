@@ -1,5 +1,7 @@
 # solr-search-lab
 
+**Live site:** [https://gerardrecinto.github.io/solr-search/](https://gerardrecinto.github.io/solr-search/)
+
 A Solr search lab: schema and text-analysis design for
 searching CI build logs, synonym expansion, faceting, cursorMark
 pagination, relevance tuning, and a zero-downtime reindex via core swap —
